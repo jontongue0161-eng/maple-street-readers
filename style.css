@@ -1,0 +1,10 @@
+body { margin: 0; font-family: Georgia, serif; background: #f7f3ec; color: #2d2a26; text-align: center; }
+header {
+  background: #7a3b2e;
+  color: #ffffff;
+  padding: 56px 16px;
+}
+h1 { font-size: 52px; margin: 0 0 12px; }
+h2 { font-size: 34px; margin-top: 56px; }
+.date { display: inline-block; font-size: 30px; border: 3px solid #2d2a26; border-radius: 12px; padding: 14px 28px; }
+p { font-size: 21px; }
