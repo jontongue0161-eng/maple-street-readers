@@ -10,3 +10,8 @@ One good book a month, over tea. New readers are very welcome.
 
 
 [See the home page](index.html)
+
+
+<p align="center">
+<img src="spinning-pot.gif" width="320" alt="A pot spinning on the wheel">
+</p>p>
